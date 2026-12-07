@@ -310,7 +310,14 @@ export default function Home() {
                     Zaid
                   </a>{" "}
                   and Abdullah la3yoon SYE community, and beyond.
-                  Also, fuck Oneprep.
+                  Also, <a
+                    className="about-credit-link"
+                    href="https://www.reddit.com/r/Sat/comments/1xujibg/the_creator_of_oneprep_abdullah_mallik_died_of_a/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    RIP A. Mallik
+                  </a>.
                 </p>
               </div>
 
